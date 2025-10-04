@@ -1,0 +1,1 @@
+"""This is going to be my first python script! I am making a simple calculator that can add, subtract, multiply, and divide any two numbers. Start Date: 05/10/2025"""
